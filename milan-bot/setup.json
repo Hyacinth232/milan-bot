@@ -1,0 +1,12 @@
+{
+    "server_id": 1332875298668154900,
+    "channels_to_rotate": [
+        "Channel1",
+        "Channel2"
+    ],
+    "channel_names_to_ids": {
+        "Channel2": 1332876430371192833,
+        "Channel1": 1332875766194638898
+    }
+}
+
